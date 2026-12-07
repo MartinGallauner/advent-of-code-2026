@@ -1,14 +1,15 @@
 package one
 
-import com.martingallauner.one.One
-import org.junit.jupiter.api.Assertions.*
+import com.martingallauner.one.mostCommonProduct
+import org.junit.jupiter.api.Assertions
 import org.junit.jupiter.api.Test
 
 class OneTest {
 
     @Test
     fun test() {
-        var one = One();
+
+        Assertions.assertEquals(9, mostCommonProduct(listOf(3,3,3)))
     }
 
 }
