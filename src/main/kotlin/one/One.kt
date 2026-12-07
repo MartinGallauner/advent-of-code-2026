@@ -1,7 +1,8 @@
 package com.martingallauner.one
 
-fun mostCommonProduct(List: List<Int>): Int {
-    return List[0] * List[1] * List[2]
+fun mostCommonProduct(input: List<Int>): Int {
+    val mostCommon = mostCommon(input)
+    return mostCommon[0] * mostCommon[1] * mostCommon[2]
 }
 
 fun mostCommon(List: List<Int>): List<Int> {

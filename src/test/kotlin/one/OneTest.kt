@@ -13,9 +13,7 @@ class OneTest {
         Assertions.assertEquals(6, mostCommonProduct(listOf(1, 2, 3)))
     }
 
-    @Test
-    fun test_most_common() {
-        val ids = """
+    val ids = """
         57
         57
         55
@@ -39,8 +37,23 @@ class OneTest {
         76
         """.trimIndent().lines().map { it.toInt() }
 
+    @Test
+    fun test_most_common() {
         Assertions.assertEquals(setOf(76, 57, 43), mostCommon(ids).toSet())
-
     }
+
+    @Test
+    fun test_product_of_most_common() {
+        Assertions.assertEquals(186276, mostCommonProduct(ids))
+    }
+
+    @Test
+    fun puzzle() {
+        val puzzleInput =
+            object {}.javaClass.getResource("/one.txt")!!.readText().trimIndent().lines().map { it.toInt() }
+
+        Assertions.assertEquals(82169685, mostCommonProduct(puzzleInput))
+    }
+
 
 }
