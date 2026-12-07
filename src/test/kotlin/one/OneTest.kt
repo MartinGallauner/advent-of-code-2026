@@ -8,8 +8,8 @@ class OneTest {
 
     @Test
     fun test() {
-
-        Assertions.assertEquals(9, mostCommonProduct(listOf(3,3,3)))
+        Assertions.assertEquals(27, mostCommonProduct(listOf(3,3,3)))
+        Assertions.assertEquals(6, mostCommonProduct(listOf(1,2,3)))
     }
 
 }

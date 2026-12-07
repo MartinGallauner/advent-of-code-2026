@@ -1,5 +1,5 @@
 package com.martingallauner.one
 
     fun mostCommonProduct(List: List<Int>): Int   {
-        return 9
+        return List[0] * List[1] * List[2]
     }
